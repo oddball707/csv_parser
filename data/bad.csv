@@ -1,0 +1,2 @@
+claim_id,patient_id,provider_npi,service_date,cpt_code,diagnosis_codes,amount,currency
+, P-3, 123456789, 2025-13-40, 12AB, X1;Y2;Z3;W4;V5, -10, XYZ
